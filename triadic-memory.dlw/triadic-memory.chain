@@ -4,6 +4,6 @@ slug  : triadic-memory
 seal  : a82f4ad726d0d703962028be08165f3ad6bfc13c71cd3f04adc8c1c7b6bacc49
 prev  : 1a6c9744642a928b451cc1ceeab1757eef482697e59a2881390187f17fefe251
 link  : 5204d700886a59c849d503a1de200b6a03992bb2ddd927d7bcc9971e3c68cae9
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
